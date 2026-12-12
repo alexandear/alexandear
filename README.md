@@ -19,13 +19,13 @@ I work on Go, static analysis, linting, and CI/CD, and I like small changes that
 
 > First, I'd like to give a big shout-out to @bombsimon, and @alexandear for their reviews of my 40+ PRs ❤️❤️❤️
 >
-> [Ludovic Fernandez](https://github.com/orgs/golangci/discussions/90#discussion-8109221), golangci-lint
+> *[Ludovic Fernandez](https://github.com/orgs/golangci/discussions/90#discussion-8109221) on [golangci-lint](https://github.com/golangci/golangci-lint/commits?author=alexandear)*
 
 > I don't know what I did to deserve your periodic cleanups, but I really appreciate it!
 >
-> [Steve Coffman](https://github.com/99designs/gqlgen/pull/3386#issuecomment-2496214428), gqlgen
+> *[Steve Coffman](https://github.com/99designs/gqlgen/pull/3386#issuecomment-2496214428) on [gqlgen](https://github.com/99designs/gqlgen/commits?author=alexandear)*
 
-More [appreciations](https://alexandear.github.io/appreciations/).
+See more [appreciations](https://alexandear.github.io/appreciations/) from the community.
 
 ## Selected writing
 
