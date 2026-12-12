@@ -1,5 +1,3 @@
-# Oleksandr Redko
-
 Backend engineer with 10+ years of commercial experience.
 I work on Go, static analysis, linting, and CI/CD, and I like small changes that improve code health for many users.
 
